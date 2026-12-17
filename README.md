@@ -32,13 +32,11 @@ homelab:
 ![k3s](https://img.shields.io/badge/k3s-24292e?style=flat-square&logo=k3s&logoColor=ffc61c)
 ![argo cd](https://img.shields.io/badge/argo%20cd-24292e?style=flat-square&logo=argo&logoColor=ef7b4d)
 ![helm](https://img.shields.io/badge/helm-24292e?style=flat-square&logo=helm&logoColor=white)
-![cert-manager](https://img.shields.io/badge/cert--manager-24292e?style=flat-square)
 ![prometheus](https://img.shields.io/badge/prometheus-24292e?style=flat-square&logo=prometheus&logoColor=e6522c)
 ![grafana](https://img.shields.io/badge/grafana-24292e?style=flat-square&logo=grafana&logoColor=f46800)
 ![traefik](https://img.shields.io/badge/traefik-24292e?style=flat-square&logo=traefikproxy&logoColor=24a1c1)
 ![etcd](https://img.shields.io/badge/etcd-24292e?style=flat-square&logo=etcd&logoColor=419eda)
 ![containerd](https://img.shields.io/badge/containerd-24292e?style=flat-square&logo=containerd&logoColor=white)
-![external secrets](https://img.shields.io/badge/external%20secrets-24292e?style=flat-square)
 ![openbao](https://img.shields.io/badge/openbao-24292e?style=flat-square&logo=openbao&logoColor=white)
 ![renovate](https://img.shields.io/badge/renovate-24292e?style=flat-square&logo=renovate&logoColor=white)
 
